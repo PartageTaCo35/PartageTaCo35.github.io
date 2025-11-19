@@ -109,6 +109,7 @@ section {
     gap: 1em;
     margin-top: 1em;
     flex-wrap: wrap; /* Permet aux éléments de passer à la ligne suivante si nécessaire */
+    margin-bottom: 50px;
 }
 
 .video-item {
@@ -132,6 +133,8 @@ section {
     color: #333;
 }
 
+
+
 /* Media query pour les petits écrans comme les téléphones */
 @media (max-width: 600px) {
     .video-container {
@@ -143,6 +146,7 @@ section {
         margin-bottom: 1em;
     }
 }
+
 
 
 footer {
