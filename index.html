@@ -1,116 +1,206 @@
 <!DOCTYPE html>
-<html lang="En">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PartageTaCo35</title>
+    <title>Partage ta co 35 – Atelier électronique à l'Edulab Pasteur, Rennes</title>
+    <meta name="description" content="Atelier électronique ouvert à tou·te·s, tous les mardis de 18h à 20h à l'Edulab Pasteur (Rennes), et Repair Café le 3e samedi du mois.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>PARTAGE TA CO 35 💡🛜</h1>
+
+    <header class="site-header">
+        <nav class="nav">
+            <a href="#accueil" class="logo">Partage ta co <span>35</span></a>
+            <ul class="nav-links">
+                <li><a href="#infos">Infos pratiques</a></li>
+                <li><a href="#repair-cafe">Repair Café</a></li>
+                <li><a href="#acces">Accès</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
     </header>
+
     <main>
-		<section>
-			<h2>Bienvenue 👋</h2>
-			
-			<p>Tu aimes bidouiller, apprendre, créer ou réparer des objets électroniques ? Que tu sois curieux·se, passionné·e ou totalement débutant·e, tu es au bon endroit !</p>
 
-			<p>👋 Jeremy, Florent et Olivier t’accueillent chaleureusement <strong>tous les mardis de 18h à 20h</strong> à l’<strong>EDULAB Pasteur</strong> (📍 1er étage, aile nord côté rue Kléber – <a href="https://maps.app.goo.gl/VRJnSNuZqLwfoNc77" target="_blank">2 place Pasteur, Rennes</a>, cf. carte plus bas).</p>
-        <div class="photo-nous">
-            <img src="medias/nous.png" alt="L'équipe">
+        <!-- ===== HERO ===== -->
+        <section id="accueil" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">Atelier électronique · Rennes</p>
+                    <h1>Bidouiller, apprendre, réparer&nbsp;<span class="accent">ensemble</span> 💡🛜</h1>
+                    <p class="lead">Tu aimes bidouiller, apprendre, créer ou réparer des objets électroniques&nbsp;? Que tu sois curieux·se, passionné·e ou totalement débutant·e, tu es au bon endroit&nbsp;!</p>
+                    <div class="hero-badges">
+                        <span class="badge">📅 Tous les mardis · 18h–20h</span>
+                        <span class="badge">🔧 Repair Café · 3<sup>e</sup> samedi · 15h–17h</span>
+                        <span class="badge">🆓 Ouvert à tou·te·s</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#acces" class="btn btn-primary">Comment venir&nbsp;?</a>
+                        <a href="#contact" class="btn btn-ghost">Nous écrire</a>
+                    </div>
+                </div>
+                <figure class="hero-photo">
+                    <img src="medias/nous.png" alt="Jeremy, Florent et Olivier, l'équipe de Partage ta co 35">
+                    <figcaption>Jeremy, Florent et Olivier t'accueillent chaleureusement&nbsp;!</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ===== ALERTE GRÈVE ===== -->
+        <div class="container">
+            <aside class="alert" role="note">
+                <div class="alert-icon" aria-hidden="true">⚠️</div>
+                <div>
+                    <h2 class="alert-title">Grèves en cours&nbsp;: accès pas forcément direct</h2>
+                    <p>En ce moment, en raison de mouvements de grève, il est possible que la porte du bâtiment soit fermée. Dans ce cas, l'un de nous doit descendre t'ouvrir&nbsp;: <strong>préviens-nous par mail avant de venir</strong> à <a href="mailto:partagetaco35@gmail.com">partagetaco35@gmail.com</a> pour qu'on puisse t'accueillir.</p>
+                </div>
+            </aside>
         </div>
 
-			<p>🕖 <strong>Important :</strong> pense à arriver <strong>avant 19h</strong> pour pouvoir entrer par la porte principale.</p>
+        <!-- ===== INFOS PRATIQUES ===== -->
+        <section id="infos" class="section">
+            <div class="container">
+                <h2 class="section-title">Infos pratiques</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">📅</div>
+                        <h3>Quand&nbsp;?</h3>
+                        <p><strong>Tous les mardis de 18h à 20h.</strong></p>
+                        <p class="note">🕖 Pense à arriver <strong>avant 19h</strong> pour pouvoir entrer par la porte principale.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">📍</div>
+                        <h3>Où&nbsp;?</h3>
+                        <p>À l'<strong>EDULAB Pasteur</strong>, 1<sup>er</sup> étage, aile nord côté rue Kléber.</p>
+                        <p><a href="https://maps.app.goo.gl/VRJnSNuZqLwfoNc77" target="_blank" rel="noopener">2 place Pasteur, Rennes ↗</a></p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">👨‍👩‍👧‍👦</div>
+                        <h3>Pour qui&nbsp;?</h3>
+                        <p>Pour tout le monde, quel que soit l'âge, dès lors qu'un parent motivé accompagne les plus jeunes. On adapte notre discours et le projet proposé.</p>
+                    </article>
+                </div>
 
-			<p>📹 Pour savoir comment nous trouver dans le bâtiment, regarde la vidéo un peu plus bas, un petit guide t'y attend.</p>
+                <h3 class="sub-title">On peut t'aider à…</h3>
+                <ul class="pills">
+                    <li>🔌 Réparer un appareil</li>
+                    <li>🛠️ Développer ton propre projet</li>
+                    <li>🤝 Contribuer à un projet en cours</li>
+                    <li>📚 Simplement apprendre en bonne compagnie</li>
+                </ul>
+            </div>
+        </section>
 
+        <!-- ===== REPAIR CAFÉ ===== -->
+        <section id="repair-cafe" class="section section-alt">
+            <div class="container repair">
+                <div class="repair-date" aria-hidden="true">
+                    <span class="repair-num">3<sup>e</sup></span>
+                    <span class="repair-day">samedi<br>du mois</span>
+                </div>
+                <div>
+                    <h2 class="section-title">Repair Café 🔧</h2>
+                    <p class="lead">Chaque <strong>3<sup>e</sup> samedi du mois, de 15h à 17h</strong>, on organise un Repair Café à l'Edulab Pasteur. Apporte ton appareil en panne, on essaie de le réparer ensemble&nbsp;!</p>
+                    <p class="note">ℹ️ Avant de venir, vérifie sur <a href="https://www.edulabpasteur.fr/" target="_blank" rel="noopener">le site de l'Edulab Pasteur</a> que le lieu est bien ouvert ce jour-là, ou <a href="mailto:partagetaco35@gmail.com?subject=Repair%20Caf%C3%A9">envoie-nous un mail</a>.</p>
+                </div>
+            </div>
+        </section>
 
-			<p>👨‍👩‍👧‍👦 Ouvert et accessible à tou·te·s, quel que soit l'âge, dès lors qu'un parent motivé est présent. Nous adapterons notre discours et proposerons un projet en conséquence. Que tu sois débutant·e ou expert·e, viens découvrir, expérimenter ou partager tes connaissances ! On peut t’aider à :<br>
-				- réparer un appareil<br>
-				- développer ton propre projet<br>
-				- contribuer sur un projet en cours<br>
-				- ou simplement apprendre en bonne compagnie !</p>
+        <!-- ===== ACCÈS ===== -->
+        <section id="acces" class="section">
+            <div class="container">
+                <h2 class="section-title">Comment nous trouver</h2>
+                <p class="section-intro">Le bâtiment est grand&nbsp;: voici un plan et une petite vidéo pour arriver jusqu'à l'atelier sans te perdre.</p>
+                <div class="access-grid">
+                    <figure class="media-card">
+                        <img src="medias/map_written.png" alt="Plan d'accès à l'atelier électronique dans l'Edulab Pasteur" class="zoomable">
+                        <figcaption>Plan pour se rendre à l'atelier</figcaption>
+                    </figure>
+                    <figure class="media-card">
+                        <video controls preload="metadata">
+                            <source src="medias/commentVenirEdulab.mp4" type="video/mp4">
+                            Ton navigateur ne supporte pas la lecture vidéo.
+                        </video>
+                        <figcaption>Suis le guide pour nous rejoindre</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
 
-			<p>ℹ️ Pour en savoir plus sur l'EDULAB qui nous accueille, visite <a href="https://www.edulabpasteur.fr/lieu/" target="_blank">le site de l'Edulab Pasteur</a> ou leur <a href="https://www.instagram.com/edulabpasteur/" target="_blank">Instagram</a>.</p>
+        <!-- ===== GALERIE ===== -->
+        <section id="galerie" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Galerie 📷</h2>
+                <p class="section-intro">Quelques projets réalisés à l'atelier. Clique sur une photo pour l'agrandir.</p>
 
-			<p>💬 Et pourquoi "Partage ta co 35" ? C’est un clin d’œil entre <em>"partager sa connaissance 💡"</em> et <em>"partager sa connexion 🛜"</em>. Alors viens avec ta curiosité... et ta bonne humeur !</p>
-			
-			<p> Contact : partagetaco35@gmail.com
-		
+                <figure class="media-card featured-video">
+                    <video controls preload="metadata">
+                        <source src="medias/video_robots.mp4" type="video/mp4">
+                        Ton navigateur ne supporte pas la lecture vidéo.
+                    </video>
+                    <figcaption>Les robots en action&nbsp;!</figcaption>
+                </figure>
 
+                <div class="gallery">
+                    <figure><img src="medias/atelier1.png" alt="Construction d'un bateau téléguidé" class="zoomable" loading="lazy"><figcaption>Construction d'un bateau téléguidé</figcaption></figure>
+                    <figure><img src="medias/atelier2.jpg" alt="Construction d'un petit robot en grand groupe" class="zoomable" loading="lazy"><figcaption>Petit robot, en grand groupe</figcaption></figure>
+                    <figure><img src="medias/photo_robots.jpeg" alt="Construction d'un petit robot en petit groupe" class="zoomable" loading="lazy"><figcaption>Petit robot, en petit groupe</figcaption></figure>
+                    <figure><img src="medias/projet_lunette_connectee2.jpeg" alt="Construction d'un prototype de lunette connectée" class="zoomable" loading="lazy"><figcaption>Prototype de lunette connectée</figcaption></figure>
+                    <figure><img src="medias/projet_lunette_connectee1.jpeg" alt="Prototype de lunette connectée terminé" class="zoomable" loading="lazy"><figcaption>Lunette connectée&nbsp;: mission réussie&nbsp;!</figcaption></figure>
+                    <figure><img src="medias/projet_testeur_continuite2.jpeg" alt="Construction d'un testeur de continuité" class="zoomable" loading="lazy"><figcaption>Testeur de continuité</figcaption></figure>
+                    <figure><img src="medias/projet_testeur_continuite3.jpeg" alt="Construction d'un testeur de continuité, étape suivante" class="zoomable" loading="lazy"><figcaption>Testeur de continuité (suite)</figcaption></figure>
+                    <figure><img src="medias/projet_testeur_continuite1.jpeg" alt="Testeur de continuité terminé" class="zoomable" loading="lazy"><figcaption>Testeur de continuité&nbsp;: mission réussie&nbsp;!</figcaption></figure>
+                </div>
+            </div>
+        </section>
 
-        <div class="photo-gallery">
-            <figure>
-                <img src="medias/map_written.png" alt="Se rendre à l'atelier électronique">
-                <figcaption>Se rendre à l'atelier électronique</figcaption>
-            </figure>
-        </div>
-	
-	<div class="video-gallery">
-	    <div class="video-container">
-	        <div class="video-item">
-	            <h3>Suivez le guide pour nous rejoindre :</h3>
-	            <video controls>
-	                <source src="medias/commentVenirEdulab.mp4" type="video/mp4">
-	                Votre navigateur ne supporte pas la balise vidéo.
-	            </video>
-	        </div>
-		<div class="video-item">
-		    <h3>Les robots en action !</h3>
-		    <video controls>
-			<source src="medias/video_robots.mp4" type="video/mp4">
-			Votre navigateur ne supporte pas la balise vidéo.
-		    </video>
-		</div>
-	    </div>
-	</div>
+        <!-- ===== À PROPOS / CONTACT ===== -->
+        <section id="contact" class="section">
+            <div class="container two-col">
+                <div class="card card-soft">
+                    <h2 class="section-title">Pourquoi «&nbsp;Partage ta co 35&nbsp;»&nbsp;?</h2>
+                    <p>C'est un clin d'œil entre <em>«&nbsp;partager sa connaissance 💡&nbsp;»</em> et <em>«&nbsp;partager sa connexion 🛜&nbsp;»</em>. Alors viens avec ta curiosité… et ta bonne humeur&nbsp;!</p>
+                    <p>Pour en savoir plus sur le lieu qui nous accueille, visite <a href="https://www.edulabpasteur.fr/lieu/" target="_blank" rel="noopener">le site de l'Edulab Pasteur</a> ou leur <a href="https://www.instagram.com/edulabpasteur/" target="_blank" rel="noopener">Instagram</a>.</p>
+                </div>
+                <div class="card card-contact">
+                    <h2 class="section-title">Nous contacter ✉️</h2>
+                    <p>Une question, un projet, ou besoin qu'on vienne t'ouvrir la porte&nbsp;? Écris-nous&nbsp;!</p>
+                    <a href="mailto:partagetaco35@gmail.com" class="btn btn-primary btn-block">partagetaco35@gmail.com</a>
+                </div>
+            </div>
+        </section>
 
-
-		<h2>Galerie photos 📷</h2>
-
-        <div class="photo-gallery">
-            <figure>
-                <img src="medias/atelier1.png" alt="Construction d'un bateau téléguidé">
-                <figcaption>Construction d'un bateau téléguidé</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/atelier2.jpg" alt="Construction d'un petit robot">
-                <figcaption>Construction d'un petit robot en grand groupe</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/photo_robots.jpeg" alt="Construction d'un bateau téléguidé">
-                <figcaption>Construction d'un petit robot en petit groupe</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/projet_lunette_connectee2.jpeg" alt="Construction d'un prototype de lunette connectée">
-                <figcaption>Construction d'un prototype de lunette connectée</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/projet_lunette_connectee1.jpeg" alt="Prototype de lunette connectée : mission réussie !">
-                <figcaption>Prototype de lunette connectée : mission réussie !</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/projet_testeur_continuite2.jpeg" alt="Construction d'un testeur de continuité">
-                <figcaption>Construction d'un testeur de continuité</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/projet_testeur_continuite3.jpeg" alt="Construction d'un testeur de continuité">
-                <figcaption>Construction d'un testeur de continuité</figcaption>
-            </figure>
-            <figure>
-                <img src="medias/projet_testeur_continuite1.jpeg" alt="Construction d'un testeur de continuité">
-                <figcaption>Construction d'un testeur de continuité : mission réussie !</figcaption>
-            </figure>
-        </div>
-
-
-	</section>
     </main>
-	
 
-    <footer>
-        <p>&copy; 2025 Partage ta co 35. Tous droits réservés.</p>
+    <footer class="site-footer">
+        <p>&copy; 2025–2026 Partage ta co 35 · Atelier électronique à l'Edulab Pasteur, Rennes</p>
     </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" hidden>
+        <button class="lightbox-close" aria-label="Fermer">&times;</button>
+        <img src="" alt="">
+        <p class="lightbox-caption"></p>
+    </div>
+
+    <script>
+        const lb = document.getElementById('lightbox');
+        const lbImg = lb.querySelector('img');
+        const lbCap = lb.querySelector('.lightbox-caption');
+        document.querySelectorAll('img.zoomable').forEach(img => {
+            img.addEventListener('click', () => {
+                lbImg.src = img.src;
+                lbImg.alt = img.alt;
+                lbCap.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent || img.alt;
+                lb.hidden = false;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        const closeLb = () => { lb.hidden = true; document.body.style.overflow = ''; };
+        lb.addEventListener('click', e => { if (e.target !== lbImg) closeLb(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+    </script>
 </body>
 </html>
